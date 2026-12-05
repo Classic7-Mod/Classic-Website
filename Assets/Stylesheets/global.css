@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    background: url("../Background.jpg") center;
+    background-size: cover;
+}
+
+h3 {
+    font-size: 12pt;
+    font-weight: normal;
+}
+
+p, li { font-size: 12px; }
+ul { padding: 5px 20px; }

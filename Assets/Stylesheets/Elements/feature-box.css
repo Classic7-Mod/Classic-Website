@@ -1,0 +1,38 @@
+.feature-containers {
+    display: flex;
+    justify-content: space-between;
+
+    padding-bottom: 10px;
+}
+
+.feature-box {
+    width: 270px;
+    min-width: 0;
+
+    background: linear-gradient(to bottom, #fff 80%, #EAF2F8 100%);
+    border: 1px solid #ccc;
+    
+    border-radius: 4px;
+}
+
+/* 
+   This code is required to both:
+      1. Keep the outline of the image
+      2. Keep the pixel-perfect quality of the image
+   That's why it's kind of a mess...
+*/
+.feature-box > img {
+    display: block;
+
+    width: calc(100% + 2px);
+    height: auto;
+
+    margin: -1px -1px 0;
+    border-radius: 4px 4px 0 0;
+
+    outline: 1px solid #ccc;
+    outline-offset: -1px;
+}
+
+/* This is set up weird because it needs to be perfectly equal in terms of height and I think I messed up something earlier. */
+.feature-info { padding: 8px 12.5px 11px; }

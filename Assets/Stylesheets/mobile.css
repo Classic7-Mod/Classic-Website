@@ -1,0 +1,121 @@
+@media (width < 1240px) {
+    html, body { height: auto; }
+    body { min-height: 100vh; }
+
+    .ctn-wrapper { height: auto; }
+
+    .container {
+        width: 100%;
+        max-width: 880px;
+        height: auto;
+
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px 12px;
+    }
+
+    .navigation-bar { width: 100%; }
+
+    .nav-wm {
+        display: block;
+
+        width: 240px;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .nav-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+
+        max-width: 560px;
+        margin: 0 auto;
+    }
+
+    .nav-link-main { width: 100%; }
+
+    .nav-link-layout {
+        justify-content: center;
+
+        min-height: 44px;
+        margin-bottom: 0;
+    }
+
+    .nav-link-desc-opacity { display: none; }
+
+    .extra-nav-links {
+        grid-column: 1 / -1;
+        justify-content: center;
+        padding-top: 0;
+    }
+
+    .extra-nav-links a {
+        display: grid;
+        place-items: center;
+
+        width: 44px;
+        height: 44px;
+    }
+
+    .window-wrapper {
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        --content-padding-inline: 14px;
+
+        height: auto;
+        overflow: visible;
+    }
+
+    .main-content p, .main-content li { font-size: 12px; }
+
+    .c7-preview {
+        width: 100%;
+        height: auto;
+    }
+
+    .feature-containers {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .feature-box { max-width: 100%; }
+
+    .download-header, .dl-desc-count {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .download-count, .download-count-hp { padding-left: 0; }
+
+    .main-content .hero-image-dl {
+        aspect-ratio: auto;
+        min-height: 180px;
+
+        gap: 12px;
+        padding: 16px var(--content-padding-inline);
+    }
+
+    .hero-image-dl img { width: clamp(56px, 20vw, 144px); }
+    .hero-image-dl-info { min-width: 0; }
+    .hero-image-dl-info h1 { font-size: clamp(22px, 5vw, 32px); }
+
+    .w7-button {
+        display: inline-flex;
+        align-items: center;
+
+        min-height: 40px;
+        font-size: 12px;
+    }
+
+    .footer { margin-top: 12px; }
+}
+
+@media (520px <= width < 1200px) {
+    .nav-links { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

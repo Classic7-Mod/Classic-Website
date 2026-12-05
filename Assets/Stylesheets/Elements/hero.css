@@ -1,0 +1,26 @@
+.main-content .hero-image-dl {
+    width: calc(100% + 2 * var(--content-padding-inline));
+    aspect-ratio: 864 / 300;
+
+    margin-inline: calc(-1 * var(--content-padding-inline));
+    margin-bottom: 18px;
+    padding: 0 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    background: url('../../Hero Images/Downloads.png') center / cover no-repeat;
+}
+
+.hero-image-dl img { width: 192px; }
+
+.hero-image-dl-info {
+    width: 300px;
+
+    color: white;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-image-dl-info h1 { font-weight: lighter; }
+.hero-image-dl-info p { opacity: 0.75; }

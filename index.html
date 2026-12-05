@@ -2,19 +2,31 @@
 <html>
     <head>
         <title>Welcome to Classic 7!</title>
-        <link rel="stylesheet" href="styles.css">
         <link rel="icon" href="Assets/Branding/favicon.png">
 
-        <meta name="title" content="Classic 7 - Your PC, resimplified.">
+        <link rel="stylesheet" href="Assets/Stylesheets/global.css">
+        <link rel="stylesheet" href="Assets/Stylesheets/navigation.css">
+        <link rel="stylesheet" href="Assets/Stylesheets/window.css">
+
+        <link rel="stylesheet" href="Assets/Stylesheets/Pages/home.css">
+        <link rel="stylesheet" href="Assets/Stylesheets/Pages/downloads.css">
+
+        <link rel="stylesheet" href="Assets/Stylesheets/Elements/button.css">
+        <link rel="stylesheet" href="Assets/Stylesheets/Elements/feature-box.css">
+        <link rel="stylesheet" href="Assets/Stylesheets/Elements/hero.css">
+        <link rel="stylesheet" href="Assets/Stylesheets/Elements/footer.css">
+        <link rel="stylesheet" href="Assets/Stylesheets/mobile.css">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="title" content="Classic 7, your PC simplified, once more.">
         <meta name="description" content="Classic 7 is a Windows 10 modification designed to look 1:1 with Windows 7.">
+        <meta name="theme-color" content="#33b5e5">
 
         <meta property="og:type" content="website">
         <meta property="og:url" content="https://classic7.lol">
-        <meta property="og:title" content="Classic 7 — Your PC, resimplified.">
+
+        <meta property="og:title" content="Classic 7, your PC simplified, once more.">
         <meta property="og:description" content="Classic 7 is a Windows 10 modification designed to look 1:1 with Windows 7.">
-        <meta property="og:image" content="https://classic7.lol/Assets/Preview.png">
-        <meta property="og:image:width" content="1112">
-        <meta property="og:image:height" content="311">
     </head>
     <body>
         <div class="ctn-wrapper">
@@ -22,88 +34,66 @@
                 <div class="navigation-bar">
                     <img alt="Classic 7 Wordmark" src="Assets/Branding/wordmark.png" class="nav-wm">
                     <div class="nav-links">
-                        <a href="/" class="nav-link-main">
+                        <a href="#home" class="nav-link-main">
                             <div class="nav-link-layout">
-                                <img alt="Home Icon" src="Assets/Icons/Home.ico">
+                                <img alt="Home Icon" src="Assets/Icons/Fugue/home.png">
                                 <div class="nav-link-desc">
-                                    <h3>Home</h3>
-                                    <p>The home page of the website.</p>
+                                    <p>Home</p>
+                                    <p class="nav-link-desc-opacity">Main page of classic7.lol.</p>
                                 </div>
                             </div>
                         </a>
-                        <a href="downloads.html" class="nav-link-main">
+                        <a href="#downloads" class="nav-link-main">
                             <div class="nav-link-layout">
-                                <img alt="Download Folder Icon" src="Assets/Icons/Downloads.ico">
+                                <img alt="Download Icon" src="Assets/Icons/Fugue/download-win.png">
                                 <div class="nav-link-desc">
-                                    <h3>Downloads</h3>
-                                    <p>Download Classic 7 reliably from our stable and fast mirrors!</p>
+                                    <p>Downloads</p>
+                                    <p class="nav-link-desc-opacity">All mirrors for Classic 7.</p>
                                 </div>
                             </div>
                         </a>
-                        <a href="credits.html" class="nav-link-main">
+                        <a href="#credits" class="nav-link-main">
                             <div class="nav-link-layout">
-                                <img alt="People Together Icon" src="Assets/Icons/Credits.ico">
+                                <img alt="People Together Icon" src="Assets/Icons/Fugue/credits.png">
                                 <div class="nav-link-desc">
-                                    <h3>Credits</h3>
-                                    <p>The people who made Classic 7 alive and possible.</p>
+                                    <p>Credits</p>
+                                    <p class="nav-link-desc-opacity">Everyone who helped in some way.</p>
                                 </div>
                             </div>
                         </a>
                         <a href="https://ko-fi.com/patrickpbt" class="nav-link-main">
                             <div class="nav-link-layout">
-                                <img alt="Star Icon" src="Assets/Icons/Donate.ico">
+                                <img alt="Piggy Bank Icon" src="Assets/Icons/Fugue/piggy-bank.png">
                                 <div class="nav-link-desc">
-                                    <h3>Donate</h3>
-                                    <p>If you like our work, please donate to us to support our work!</p>
+                                    <p>Donate</p>
+                                    <p class="nav-link-desc-opacity">Support Classic 7 development!</p>
                                 </div>
                             </div>
                         </a>
                         <div class="extra-nav-links">
-                            <a href="https://discord.gg/srjXHNjbjS">
-                                <img alt="Mail Icon" src="Assets/Icons/Contact.ico" class="extra-nav">
-                            </a>
                             <a href="https://github.com/Classic7-Mod">
-                                <img alt="GitHub Icon modified to look older" src="Assets/Icons/GitHub.ico" class="extra-nav">
+                                <img alt="GitHub Icon" src="Assets/Icons/Stock/GitHub.svg" class="extra-nav">
+                            </a>
+                            <a href="https://discord.gg/srjXHNjbjS">
+                                <img alt="Discord Icon" src="Assets/Icons/Stock/Discord.svg" class="extra-nav">
+                            </a>
+                            <a href="https://reddit.com/r/classic7">
+                                <img alt="Reddit Icon" src="Assets/Icons/Stock/Reddit.svg" class="extra-nav">
                             </a>
                         </div>
                     </div>
                 </div>
                 <div class="window-wrapper">
                     <div class="main-content">
-                        <div class="main-desc">
-                            <h3>Welcome to Classic 7!</h3>
-                            <p class="desc-of-c7">
-                               Classic 7 is a Windows 10 (IoT Enterprise LTSC 2021) modification made to look 1:1 to Windows 7. 
-                               It has all of the goodies that Windows 7 had along with some extras included!
-                               Classic 7 features a 1:1 OOBE recreation, meaning it'll feel just like your PC simplified once more.
-                            </p>
-                            <img src="Assets/Preview.png" class="c7-preview">
-                        </div>
-                        <div class="features-desc">
-                            <h3>What features does Classic 7 contain?</h3>
-                            <p>
-                               Classic 7 comes with most of the features that Windows 7 had, along with some exceptions that may or may not happen to be included in the near future. 
-                               Some features included from Windows 7 are:
-                            </p>
-                            <ul>
-                                <li>Aero Glass! <a href="Assets/Preview Images/Aero Glass Preview.png">Preview of Aero working</a></li>
-                                <li>Support for .themepack files from Windows 7! <a href="Assets/Preview Images/ThemePack Preview.png">Preview of .themepack files working</a></li>
-                                <li>All of the beloved gadgets you remember! <a href="Assets/Preview Images/Gadgets Preview.png">Preview of gadgets working on the desktop</a></li>
-                                <li>Windows Media Center is fully intact and functional! <a href="Assets/Preview Images/WMC Preview.png">Preview of Media Center playing a file from Sample Music</a></li>
-                                <li>And of course, the beautiful theme elements from Windows 7! <a href="Assets/Preview Images/ComCtrl Preview.png">Preview of common controls used in Windows</a></li>
-                            </ul>
-                        </div>
-                        <div class="downloads-desc">
-                            <h3>What are you waiting for?</h3>
-                            <p class="dl-p">If you like what you see, why not try Classic 7 out for a test drive? Download Classic 7 with the button below!</p>
-                            <a class="w7-button" href="downloads.html"><span>Download now!</span></a>
-                        </div>
+                        <div id="page-content"></div>
                         <div class="footer">
-                            <p>Classic 7 is not affiliated with Microsoft and is a fan-project. Windows and the Windows logo are property of Microsoft. | BG by <a href="https://unsplash.com/photos/dark-textured-leaf-surface-with-prominent-veins-I8rNyiCKX0U">Mike Hindle on Unsplash</a></p>
+                            <p>Classic 7 is not affiliated with Microsoft and is a fan-project. Windows and the Windows logo are property of Microsoft. | Background by <a href="https://unsplash.com/photos/orange-dahlia-flowers-with-water-droplets-plb6WRPuxO0">Liana S on Unsplash</a></p>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+        <script src="Assets/JavaScript/counter.js"></script>
+        <script src="Assets/JavaScript/html-fill.js"></script>
     </body>
 </html>

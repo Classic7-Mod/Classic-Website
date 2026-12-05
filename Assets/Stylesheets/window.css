@@ -1,0 +1,64 @@
+.ctn-wrapper {
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 1200px;
+    height: 100%;
+
+    padding: 30px 0;
+    
+    display: flex;
+    justify-content: space-between;
+}
+
+.window-wrapper {
+    height: 100%;
+    width: 880px;
+
+    padding: 6px;
+
+    background-color: #435F6788;
+    backdrop-filter: blur(3px);
+    box-shadow:
+        0 6px 18px rgba(0, 0, 0, 0.30),
+        0 2px 6px rgba(0, 0, 0, 0.35),
+        0 0 1px rgba(0, 0, 0, 0.45);
+
+    border: 1px solid #E0E1E1;
+    border-radius: 8px;
+
+    background-image: url('Assets/Side Highlight.png');
+    background-repeat: no-repeat;
+    background-size: 100% 50%;
+    background-position: top center;
+}
+
+.main-content h3 {
+    /* This is the color used by the Windows Control Panel for page headers. */
+    color: #002A9C;
+
+    padding-bottom: 2px;
+}
+
+.main-content {
+    --content-padding-inline: 20px;
+        
+    position: relative;
+    overflow: auto;
+
+    height: 100%;
+
+    background-color: white;
+    box-shadow: 0 0 0 1px #AAAAAB;
+
+    border: 1px solid #282829;
+    
+    display: flex;
+    flex-direction: column;
+
+    padding: 12px var(--content-padding-inline);
+}

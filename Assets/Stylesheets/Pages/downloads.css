@@ -1,0 +1,20 @@
+.download-header {
+    display: flex;
+    align-items: flex-end;
+    
+    padding-bottom: 12px;
+}
+
+.download-count, .download-count-hp {
+    color: gray;
+
+    padding-left: 6px;
+    padding-bottom: 3px;
+}
+
+.dl-desc-count {
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+}
